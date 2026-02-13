@@ -19,7 +19,7 @@
   "homepage": "https://github.com/siddav83/warcraft-3-unit-stats#readme",
   "dependencies": {
     "cheerio": "^1.0.0-rc.6",
-    "json-server": "^0.16.3",
+    "json-server": "^1.0.0-beta.5",
     "puppeteer": "^9.0.0",
     "request": "^2.88.2",
     "request-promise-native": "^1.0.9"
